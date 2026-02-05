@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 **[당사에서 제공하는 샘플코드에 대한 유의사항]**
 
 - 샘플 코드는 한국투자증권 Open API(KIS Developers)를 연동하는 예시입니다. 고객님의 개발 부담을 줄이고자 참고용으로 제공되고 있습니다.
@@ -312,3 +313,6 @@ uv sync --reinstall
 # 📧 문의사항
 
 - [💬 한국투자증권 Open API 챗봇](https://chatgpt.com/g/g-68b920ee7afc8191858d3dc05d429571-hangugtujajeunggweon-open-api-seobiseu-gpts)에 언제든 궁금한 점을 물어보세요.
+=======
+# StockProgram.ver1
+>>>>>>> 9a20a01d4f2556974503820b4ed467de015be212
